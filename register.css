@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.registerPage{
+    display: flex;
+    padding: 85px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+.forImage img{
+    height: auto;
+    width: 360px;
+    margin-top: 45px;
+}
+.registerBox{
+    display: flex;
+    flex-direction: column;
+}
+
+.registerBox h1{
+    text-align: center;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.subtitle{
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 25px;
+}
+.register-box{
+    margin-bottom: 15px;
+}
+
+.register-box input{
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.register-box input:focus{
+    outline: none;
+    border-color: #659ef9;
+    box-shadow: 0 0 5px rgba(101,158,249,0.5);
+}
+
+.signUp{
+    background: linear-gradient(135deg, #659ef9, #3f7afc);
+    border: none;
+    padding: 12px;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signUp:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+.logIn{
+    text-decoration: none;
+}
+.logIn p{
+    font-size: 15px;
+    padding-top: 12px;
+}
+.logIn a{
+    font-size: 13px;
+    text-decoration: none;
+    color: #659ef9;
+}
+
+/* ============================= */
+/* iPhone 12 Pro Responsive */
+/* Screen width: 390px */
+/* ============================= */
+
+@media (max-width: 430px) {
+
+    body{
+        padding: 10px;
+    }
+
+    .registerPage{
+        flex-direction: column;
+        padding: 20px;
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .forImage{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .forImage img{
+        width: 100%;
+        max-width: 280px;
+        margin-top: 0;
+    }
+
+    .registerBox{
+        width: 100%;
+    }
+
+    .registerBox h1{
+        font-size: 22px;
+    }
+
+    .register-box input{
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .signUp{
+        width: 100%;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .logIn p{
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .logIn a{
+        font-size: 14px;
+    }
+}

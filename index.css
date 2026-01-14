@@ -1,0 +1,191 @@
+
+/* HEADER */
+.header {
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: larger;
+    background-color: white;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+}
+
+.logo {
+    font-size: 30px;
+    text-decoration: none;
+    color: black;
+}
+
+.logo span {
+    color: pink;
+}
+
+/* NAVIGATION */
+.navbar a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+}
+
+.navbar a:hover {
+    color: pink;
+}
+
+/* ICONS */
+.icons img {
+    height: 30px;
+    width: 30px;
+    margin-left: 10px;
+}
+
+.icons img:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+/* MAIN SECTION */
+.mainpage {
+    background-position: center;
+}
+
+.mainpage p {
+    font-size: 18px;
+}
+
+.main {
+    text-align: center;
+    height: "430px";
+    width: "330px";
+    margin: 0 20px;
+    padding: 0 20px;
+}
+
+.heading {
+    font-size: 38px;
+    font-weight: 600px;
+}
+
+.heading1 {
+    font-size: 28px;
+    font-weight: 500;
+    color: rgb(237, 159, 174);
+}
+
+.flower {
+    display: flex;
+    justify-content: space-between;
+    padding: 158px;
+}
+
+#shopNow {
+    background-color: black;
+    color: white;
+    box-shadow: 2rem .1rem 1rem rgba(0, 0, 0, .1);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* for about section */
+.about {
+    align-items: center;
+    justify-content: center;
+    padding: 80px 100px;
+}
+
+.about h1 {
+    align-items: center;
+    text-align: center;
+}
+
+.aboutsection {
+    text-align: center;
+    display: flex;
+}
+
+.about img {
+    width: 570px;
+    height: 500px;
+    border-radius: 8px;
+    margin-right: 50px;
+
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 44px;
+}
+
+/* for collections */
+.collections {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px 0px 10px 115px;
+}
+
+.collection {
+    margin: 20px;
+    text-align: center;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+    border-radius: 8px;
+}
+
+.collection img {
+    width: 300px;
+    height: 400px;
+    border-radius: 8px;
+}
+
+.collectionhead h1 {
+    font-weight: 600;
+    justify-content: center;
+    text-align: center;
+}
+
+#buyNow {
+    background-color: black;
+    color: white;
+    box-shadow: 2rem .1rem 1rem rgba(0, 0, 0, .1);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 5px;
+    margin-bottom: 14px;
+}
+
+/* for footer section */
+.footer {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 54px;
+}
+
+.footer h3 {
+    margin-bottom: 20px;
+}
+
+.footer a:hover {
+    color: pink;
+}
+
+.forfooter ul {
+    list-style: none;
+    padding: 0;
+}
+
+.forfooter ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+.forfooter p a {
+    text-decoration: none;
+    color: black;
+}

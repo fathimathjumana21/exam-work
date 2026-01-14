@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.loginPage{
+    display: flex;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+.forImage img{
+    height: auto;
+    width: 300px;
+}
+.loginBox{
+    display: flex;
+    flex-direction: column;
+}
+
+.loginBox h1{
+    text-align: center;
+    color: #333;
+    padding-bottom: 3px;
+}
+.subtitle{
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+.input-box{
+    margin-bottom: 15px;
+}
+.input-box input{
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.forgot-link{
+    text-align: right;
+    margin-bottom: 13px;
+}
+
+.forgot-link a{
+    text-decoration: none;
+    font-size: 13px;
+    color: #659ef9;
+}
+
+.forgot-link a:hover{
+    text-decoration: underline;
+}
+.loginBox P{
+    padding-bottom: 10px;
+}
+.login{
+    background: linear-gradient(135deg, #659ef9, #3f7afc);
+    border: none;
+    padding: 12px;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+.signIn{
+    text-decoration: none;
+    border-color: #659ef9;
+}
+.signIn a{
+    text-decoration: none;
+    font-size: 13px;
+    color: #659ef9;
+}
+.signIn p{
+    font-size: 15px;
+    padding-top: 12px;
+}
+.signIn a:hover{
+    text-decoration: underline;
+}
+
+
+@media (max-width: 390px) {
+
+    body {
+        padding: 10px;
+        overflow-x: hidden;
+    }
+
+    .loginPage {
+        flex-direction: column;      /* Stack image & form */
+        padding: 20px;
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .forImage {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .forImage img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    .loginBox {
+        width: 100%;
+    }
+
+    .loginBox h1 {
+        font-size: 20px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+
+    .input-box input {
+        padding: 11px;
+        font-size: 14px;
+    }
+
+    .forgot-link {
+        text-align: center;
+    }
+
+    .login {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .signIn p {
+        font-size: 14px;
+        text-align: center;
+    }
+}
